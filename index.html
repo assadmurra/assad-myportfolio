@@ -225,6 +225,69 @@
         </div>
     </section>
 
+    <!-- Data Management Section -->
+    <section class="data-management" id="data">
+        <div class="container">
+            <h2 class="section-title">Data Management</h2>
+            <div class="data-controls">
+                <button id="insertBtn" class="btn">Insert</button>
+                <input type="text" id="searchInput" placeholder="Search by name or description..." class="search-input">
+                <button id="searchBtn" class="btn">Search</button>
+                <button id="deleteBtn" class="btn btn-secondary">Delete Selected</button>
+                <button id="updateBtn" class="btn btn-secondary">Update Selected</button>
+            </div>
+            <div id="dataForm" class="data-form" style="display: none;">
+                <input type="text" id="formId" placeholder="ID" readonly>
+                <input type="text" id="formName" placeholder="Name" required>
+                <input type="text" id="formDesc" placeholder="Description" required>
+                <input type="text" id="formCat" placeholder="Category" required>
+                <button id="submitFormBtn" class="btn">Submit</button>
+                <button id="cancelFormBtn" class="btn btn-secondary">Cancel</button>
+            </div>
+            <table id="dataTable" class="data-table">
+                <thead>
+                    <tr>
+                        <th>Select</th>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                        <th>Category</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><input type="checkbox" class="row-checkbox"></td>
+                        <td>1</td>
+                        <td>E-Commerce Platform</td>
+                        <td>Full-stack development of a modern e-commerce solution</td>
+                        <td>web</td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" class="row-checkbox"></td>
+                        <td>2</td>
+                        <td>Mobile App UI</td>
+                        <td>User interface design for a fitness tracking application</td>
+                        <td>design</td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" class="row-checkbox"></td>
+                        <td>3</td>
+                        <td>Corporate Website</td>
+                        <td>Responsive website for a financial services company</td>
+                        <td>web</td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" class="row-checkbox"></td>
+                        <td>4</td>
+                        <td>Brand Identity</td>
+                        <td>Complete branding package for a startup company</td>
+                        <td>branding</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
     <!-- Testimonials Section -->
     <section class="testimonials" id="testimonials">
         <div class="container">
